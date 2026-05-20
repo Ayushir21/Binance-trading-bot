@@ -1,0 +1,18 @@
+2024-01-15 14:25:30 - trading_bot - INFO - ============================================================
+2024-01-15 14:25:30 - trading_bot - INFO - Trading Bot Started
+2024-01-15 14:25:30 - trading_bot - INFO - ============================================================
+2024-01-15 14:25:30 - trading_bot - INFO - Symbol: BTCUSDT, Side: BUY, Type: MARKET
+2024-01-15 14:25:30 - trading_bot - INFO - Initializing Binance Futures client...
+2024-01-15 14:25:30 - trading_bot - INFO - Initialized BinanceFuturesClient with API key: ABC123DE...
+2024-01-15 14:25:31 - trading_bot - DEBUG - GET /fapi/v1/time with params: {}
+2024-01-15 14:25:31 - trading_bot - DEBUG - Response: {'serverTime': 1705334731123}
+2024-01-15 14:25:31 - trading_bot - INFO - Connected to Binance (server time: 1705334731123)
+2024-01-15 14:25:31 - trading_bot - INFO - OrderManager initialized
+2024-01-15 14:25:31 - trading_bot - INFO - Placing order...
+2024-01-15 14:25:31 - trading_bot - INFO - Placing MARKET BUY order: BTCUSDT qty=0.001 price=None
+2024-01-15 14:25:31 - trading_bot - DEBUG - POST /fapi/v1/order with params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'timestamp': 1705334731456, 'signature': 'abc123def456ghi789jkl012mno345pqr678stu901vwx234yz'}
+2024-01-15 14:25:32 - trading_bot - DEBUG - Response: {'orderId': 1234567890, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'side': 'BUY', 'type': 'MARKET', 'origQty': '0.001', 'executedQty': '0.001', 'avgPrice': '45123.50', 'time': 1705334732000, 'updateTime': 1705334732500}
+2024-01-15 14:25:32 - trading_bot - INFO - Order placed successfully: 1234567890
+2024-01-15 14:25:32 - trading_bot - INFO - ✓ Order placed successfully!
+2024-01-15 14:25:32 - trading_bot - INFO - Trading Bot Ended
+2024-01-15 14:25:32 - trading_bot - INFO - ============================================================

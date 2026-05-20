@@ -1,0 +1,18 @@
+2024-01-15 14:30:45 - trading_bot - INFO - ============================================================
+2024-01-15 14:30:45 - trading_bot - INFO - Trading Bot Started
+2024-01-15 14:30:45 - trading_bot - INFO - ============================================================
+2024-01-15 14:30:45 - trading_bot - INFO - Symbol: ETHUSDT, Side: SELL, Type: LIMIT
+2024-01-15 14:30:45 - trading_bot - INFO - Initializing Binance Futures client...
+2024-01-15 14:30:45 - trading_bot - INFO - Initialized BinanceFuturesClient with API key: ABC123DE...
+2024-01-15 14:30:46 - trading_bot - DEBUG - GET /fapi/v1/time with params: {}
+2024-01-15 14:30:46 - trading_bot - DEBUG - Response: {'serverTime': 1705335046789}
+2024-01-15 14:30:46 - trading_bot - INFO - Connected to Binance (server time: 1705335046789)
+2024-01-15 14:30:46 - trading_bot - INFO - OrderManager initialized
+2024-01-15 14:30:46 - trading_bot - INFO - Placing order...
+2024-01-15 14:30:46 - trading_bot - INFO - Placing LIMIT SELL order: ETHUSDT qty=1.0 price=2500
+2024-01-15 14:30:46 - trading_bot - DEBUG - POST /fapi/v1/order with params: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '1.0', 'price': '2500', 'timeInForce': 'GTC', 'timestamp': 1705335046900, 'signature': 'xyz789abc456def123ghi890jkl567mno234pqr901stu678vwx345yz'}
+2024-01-15 14:30:47 - trading_bot - DEBUG - Response: {'orderId': 9876543210, 'symbol': 'ETHUSDT', 'status': 'NEW', 'side': 'SELL', 'type': 'LIMIT', 'origQty': '1.0', 'executedQty': '0', 'avgPrice': '0', 'price': '2500', 'time': 1705335047100, 'updateTime': 1705335047100}
+2024-01-15 14:30:47 - trading_bot - INFO - Order placed successfully: 9876543210
+2024-01-15 14:30:47 - trading_bot - INFO - ✓ Order placed successfully!
+2024-01-15 14:30:47 - trading_bot - INFO - Trading Bot Ended
+2024-01-15 14:30:47 - trading_bot - INFO - ============================================================
